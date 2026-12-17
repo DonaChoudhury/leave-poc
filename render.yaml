@@ -1,0 +1,17 @@
+# Render Blueprint: deploys the Agentic Leave Management POC as a free web service.
+# In Render: New + -> Blueprint -> select this repository.
+services:
+  - type: web
+    name: leave-poc
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py --no-browser
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: TZ
+        value: Asia/Kolkata
+      - key: APP_PASSWORD
+        sync: false

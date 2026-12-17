@@ -1,0 +1,30 @@
+{
+  "_comment": "Gap-fill data for the POC. The Excel workbook supplies employees, managers' names, Vacation/Casual entitlements and the leave log. The deck asks for join_date, manager_id, leave_type policy columns, HRBP routing and blackout dates, which are not in the workbook, so they are seeded here. Edit freely and use 'Reset demo data' to reload.",
+  "managers": [
+    {"employee_id": "MGR001", "name": "Sarah Connor", "department": "Operations", "title": "Operations Manager", "join_date": "2014-02-10"},
+    {"employee_id": "MGR002", "name": "Clark Kent",   "department": "Engineering", "title": "Engineering Manager", "join_date": "2015-06-01"},
+    {"employee_id": "MGR003", "name": "Tony Stark",   "department": "Commercial", "title": "Commercial Manager", "join_date": "2013-09-16"},
+    {"employee_id": "MGR004", "name": "Bruce Wayne",  "department": "Product", "title": "Product Manager", "join_date": "2016-01-11"}
+  ],
+  "hrbp": {"employee_id": "HRB001", "name": "Priya Nair", "department": "HR", "title": "HR Business Partner", "join_date": "2017-04-03"},
+  "admin": {"employee_id": "ADM001", "name": "Leave System Admin", "department": "HR", "title": "HR Systems Administrator", "join_date": "2018-08-20"},
+  "employee_join_dates": {
+    "EMP001": "2019-03-11", "EMP002": "2021-07-05", "EMP003": "2024-02-19", "EMP004": "2018-11-26",
+    "EMP005": "2020-01-13", "EMP006": "2025-03-03", "EMP007": "2022-09-12", "EMP008": "2017-05-08",
+    "EMP009": "2023-06-26", "EMP010": "2025-08-18", "EMP011": "2016-10-03", "EMP012": "2022-01-17",
+    "EMP013": "2021-04-12", "EMP014": "2019-09-30", "EMP015": "2023-11-06", "EMP016": "2020-06-22",
+    "EMP017": "2018-02-05", "EMP018": "2024-07-15", "EMP019": "2021-12-06", "EMP020": "2017-08-28"
+  },
+  "leave_types": [
+    {"code": "VAC", "name": "Vacation", "category": "Standard", "annual_entitlement": 15, "carry_forward_cap": 5, "notice_days": 3, "max_consecutive": 10, "requires_hrbp": 0, "min_service_months": 0, "backdate_days": 0, "blackout_applies": 1, "description": "Annual / vacation leave. Per-employee entitlement comes from 'Initial Vacation Leave' in the workbook."},
+    {"code": "CAS", "name": "Casual", "category": "Standard", "annual_entitlement": 7, "carry_forward_cap": 0, "notice_days": 1, "max_consecutive": 3, "requires_hrbp": 0, "min_service_months": 0, "backdate_days": 0, "blackout_applies": 1, "description": "Short personal leave. Per-employee entitlement comes from 'Initial Casual Leave' in the workbook."},
+    {"code": "SCK", "name": "Sick", "category": "Standard", "annual_entitlement": 10, "carry_forward_cap": 0, "notice_days": 0, "max_consecutive": 5, "requires_hrbp": 0, "min_service_months": 0, "backdate_days": 7, "blackout_applies": 0, "description": "Sick leave. Can be applied up to 7 days after the fact and is exempt from blackout windows."},
+    {"code": "SAB", "name": "Sabbatical", "category": "Special", "annual_entitlement": 30, "carry_forward_cap": 0, "notice_days": 30, "max_consecutive": 30, "requires_hrbp": 1, "min_service_months": 36, "backdate_days": 0, "blackout_applies": 1, "description": "Special leave. Needs 3+ years of service and 30 days' notice, and is routed to Manager + HRBP."}
+  ],
+  "blackouts": [
+    {"name": "Year-end financial close", "start_date": "2026-12-28", "end_date": "2026-12-31", "department": "Finance"},
+    {"name": "Platform release freeze", "start_date": "2027-01-18", "end_date": "2027-01-22", "department": "Engineering"},
+    {"name": "Fiscal year-end (company-wide)", "start_date": "2027-03-30", "end_date": "2027-03-31", "department": "All"}
+  ],
+  "settings": {"day_count_mode": "calendar", "as_of_date": "", "hrbp_id": "HRB001"}
+}

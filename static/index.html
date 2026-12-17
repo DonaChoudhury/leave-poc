@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic Leave Management · POC</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5h16v3H4zM4 10.5h10v3H4zM4 16h16v3H4z" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <div class="brand-title">Agentic Leave Management</div>
+      <div class="brand-sub">ERP-independent POC · SQLite · Modular agents</div>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span class="asof" id="asof" title="Business date used by the rules engine"></span>
+    <label class="persona">
+      <span>Signed in as</span>
+      <select id="persona" aria-label="Switch persona"></select>
+    </label>
+    <button class="icon-btn" id="bell" aria-label="Notifications">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1z" fill="currentColor"/></svg>
+      <span class="badge hidden" id="bell-count"></span>
+    </button>
+    <button class="btn btn-primary" id="assistant-btn">
+      <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 4h16v12H7l-3 3z" fill="currentColor"/></svg>
+      Leave Assistant
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="nav"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<aside class="drawer" id="notif-drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Notifications</h3><button class="icon-btn" data-close="notif-drawer" aria-label="Close">✕</button></div>
+  <div class="drawer-body" id="notif-list"></div>
+</aside>
+
+<aside class="drawer drawer-wide" id="assistant-drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div><h3>Leave Assistant</h3><div class="muted small">Routes plain-English requests to the same agents the screens use</div></div>
+    <button class="icon-btn" data-close="assistant-drawer" aria-label="Close">✕</button>
+  </div>
+  <div class="chat" id="chat"></div>
+  <div class="chips" id="chat-chips"></div>
+  <form class="chat-form" id="chat-form">
+    <input id="chat-input" autocomplete="off" placeholder="e.g. apply casual leave on Dec 24">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</aside>
+
+<div class="modal-backdrop hidden" id="modal"><div class="modal" role="dialog" aria-modal="true" id="modal-body"></div></div>
+<div class="toasts" id="toasts"></div>
+<script src="/app.js"></script>
+</body>
+</html>

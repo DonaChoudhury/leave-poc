@@ -1,0 +1,2 @@
+# No third-party packages are needed: the app uses only the Python standard library.
+# This file exists so hosting platforms (e.g. Render) have a standard build step.

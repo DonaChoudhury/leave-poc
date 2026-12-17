@@ -1,0 +1,21 @@
+Employee ID,First Name,Last Name,Department,Manager Name,Status,Initial Vacation Leave,Initial Casual Leave
+EMP001,Alice,Smith,IT Support,Sarah Connor,Active,19,7
+EMP002,Bob,Jones,Sales,Sarah Connor,Active,20,10
+EMP003,Charlie,Brown,Engineering,Clark Kent,Active,11,6
+EMP004,Diana,Prince,Engineering,Clark Kent,Active,16,10
+EMP005,Evan,Davis,HR,Sarah Connor,Active,18,6
+EMP006,Fiona,Clark,Sales,Clark Kent,Active,15,6
+EMP007,George,Miller,Sales,Tony Stark,Active,11,8
+EMP008,Hannah,Wilson,IT Support,Tony Stark,Active,16,5
+EMP009,Ian,Moore,IT Support,Clark Kent,Active,12,10
+EMP010,Julia,Taylor,Marketing,Tony Stark,Active,10,7
+EMP011,Kevin,Anderson,Engineering,Bruce Wayne,Active,18,7
+EMP012,Laura,Thomas,Marketing,Clark Kent,Active,16,7
+EMP013,Mike,Jackson,IT Support,Clark Kent,Active,13,9
+EMP014,Nina,White,Finance,Tony Stark,Active,13,6
+EMP015,Oscar,Harris,Marketing,Tony Stark,Active,18,5
+EMP016,Paul,Martin,Sales,Clark Kent,Active,14,8
+EMP017,Quinn,Thompson,Finance,Sarah Connor,Active,17,5
+EMP018,Rachel,Garcia,Marketing,Bruce Wayne,Active,17,8
+EMP019,Sam,Martinez,Marketing,Tony Stark,Active,17,6
+EMP020,Tina,Robinson,Finance,Clark Kent,Active,19,10

@@ -1,0 +1,5 @@
+Request ID,Employee ID,Leave Type,Start Date,End Date,Days Requested,Manager Action,Audit/System Status
+REQ001,EMP001,Vacation,2026-10-10,2026-10-11,2,Approved,Saved to Flat File
+REQ002,EMP002,Casual,2026-10-15,2026-10-15,1,Approved,Saved to Flat File
+REQ003,EMP003,Vacation,2026-11-01,2026-11-05,5,Pending,Processing
+REQ004,EMP001,Casual,2026-12-20,2026-12-20,1,Rejected,Saved to Flat File
